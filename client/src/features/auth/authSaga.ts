@@ -9,7 +9,7 @@ function* handleAuth(action: any): any {
     console.log("Hi from AuthSaga");
     
     const response = yield call(axiosInstance.post, `http://localhost:5000${endpoint}`, action.payload);
-    const { token, user } = response.data;
+    const { token } = response.data;
     localStorage.setItem('token', token);
     
     yield put(authSuccess(response.data));

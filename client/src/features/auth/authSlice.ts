@@ -16,7 +16,9 @@ const authSlice = createSlice({
     initialState,
     reducers: {
         authRequest: (state, action) => { 
-            state.loading = true;    
+            state.loading = true; 
+            console.log(action);
+            
         },
         authSuccess: (state, action) => {
             state.loading = false;

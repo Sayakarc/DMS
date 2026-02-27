@@ -24,10 +24,6 @@ interface DriveItem {
     parentId: string | null;
 }
 
-interface Breadcrumb{
-    id: string;
-    name: string;
-}
 
 const DriveSlice = createSlice({
     name: 'drive',
